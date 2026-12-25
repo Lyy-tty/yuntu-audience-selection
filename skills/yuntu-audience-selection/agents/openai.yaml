@@ -1,0 +1,4 @@
+interface:
+  display_name: "巨量云图人群圈选与推送"
+  short_description: "在巨量云图评估关键词、圈选人群并核验画像，按授权推送至指定账户"
+  default_prompt: "请用 $yuntu-audience-selection 在巨量云图为指定品牌圈选近30天搜索过洗碗机至少2次的人群，生成并核验画像，暂不推送。"
